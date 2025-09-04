@@ -1,0 +1,130 @@
+.all {
+    width: 100%;
+    background-color: #FFFFFF;
+    margin: auto;
+
+    .contact {
+        padding: 40px 20px 60px;
+        max-width: 1280px;
+        margin: auto;
+        background-color: #e4f2e71b;
+
+        h2 {
+            font-size: 37px;
+            font-weight: 700;
+            text-transform: capitalize;
+            color: #0D0D0D;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #5A5A5A;
+            margin-bottom: 40px;
+            max-width: 700px;
+        }
+
+        .form {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            .row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+
+                .field {
+                    flex: 1 1 calc(33.333% - 20px);
+                    display: flex;
+                    flex-direction: column;
+                    min-width: 250px;
+
+                    label {
+                        font-weight: 600;
+                        font-size: 14px;
+                        margin-bottom: 6px;
+                        color: #222;
+                    }
+
+                    input,
+                    select {
+                        padding: 12px 14px;
+                        background: #EFF0F3;
+                        font-size: 14px;
+                        border: 1.4px solid #EFF0F3;
+                        border-radius: 5px;
+                        outline: none;
+                        transition: border 0.2s;
+
+                        &:focus {
+                            border-color: #ccc;
+                        }
+                    }
+                }
+            }
+
+            .submitBtn {
+                align-self: flex-start;
+                padding: 10px 26px;
+                letter-spacing: 1px;
+                background-color: #e04e00;
+                color: #fff;
+                font-size: 18px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-weight: 600;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition-duration: .3s;
+
+                &:hover {
+                    transition-duration: .3s;
+                    background-color: #FF5B00;
+                    transform: translateY(-4px);
+                }
+            }
+        }
+    }
+
+
+    @media (max-width: 1024px) {
+        .contact {
+            .form {
+                .row {
+                    .field {
+                        flex: 1 1 calc(50% - 20px);
+                    }
+                }
+            }
+        }
+    }
+
+    @media (max-width: 640px) {
+        .contact {
+            padding: 40px 16px;
+
+            h2 {
+                font-size: 28px;
+            }
+
+            .form {
+                gap: 20px;
+
+                .row {
+                    flex-direction: column;
+
+                    .field {
+                        flex: 1 1 100%;
+                        min-width: 100%;
+                    }
+                }
+
+                .submitBtn {
+                    width: 100%;
+                    text-align: center;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,85 @@
+.all {
+    width: 100%;
+    background: #f8f8f8;
+    margin: auto;
+
+    .card-carousel {
+        max-width: 1200px;
+        margin: auto;
+        padding: 50px 0 40px;
+        background: #f8f8f8;
+        text-align: start;
+
+        .carousel-title {
+            font-size: 30px;
+            font-weight: 600;
+            padding-left: 15px;
+            margin-bottom: 30px;
+            color: #000000;
+        }
+
+        .swiper-card-wrapper {
+            padding-bottom: 20px;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 120px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            padding: 0 20px;
+            transition: filter 0.3s ease;
+        }
+    }
+}
+
+/* 📱 Responsive */
+@media (max-width: 1024px) {
+    .card-carousel {
+        padding: 40px 0;
+
+        .carousel-title {
+            font-size: 26px;
+        }
+
+        .card-image {
+            height: 100px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .card-carousel {
+        padding: 30px 0;
+
+        .carousel-title {
+            font-size: 22px;
+        }
+
+        .swiper-card-wrapper {
+            padding-bottom: 15px;
+        }
+
+        .card-image {
+            height: 80px;
+            padding: 0 10px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .card-carousel {
+        padding: 20px 0;
+
+        .carousel-title {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .card-image {
+            height: 60px;
+            padding: 0 5px;
+        }
+    }
+}
